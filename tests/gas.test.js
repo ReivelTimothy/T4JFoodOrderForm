@@ -1,0 +1,11 @@
+const test=require('node:test'),assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs'),path=require('node:path');
+test('generated GAS files match local core and persist roster/orders (simulated services)',()=>{
+ const saved={GAS_SECRET:'test-secret'};let locked=false;
+ const props={getProperty:k=>saved[k]||null,getProperties:()=>({...saved}),setProperty:(k,v)=>saved[k]=v,setProperties:o=>Object.assign(saved,o),deleteProperty:k=>delete saved[k]};
+ const ctx=vm.createContext({PropertiesService:{getScriptProperties:()=>props},LockService:{getScriptLock:()=>({tryLock(){if(locked)return false;locked=true;return true},hasLock:()=>locked,releaseLock(){locked=false}})},Utilities:{newBlob:s=>({getBytes:()=>Buffer.from(s)})},ContentService:{MimeType:{JSON:'json'},createTextOutput:s=>({setMimeType:()=>s})}});
+ for(const f of ['Catalog.gs','Core.gs','Storage.gs'])vm.runInContext(fs.readFileSync(path.join(__dirname,'../backend',f),'utf8'),ctx);
+ const call=(action,payload={},secret='test-secret')=>JSON.parse(ctx.doPost({postData:{contents:JSON.stringify({secret,action,payload})}}));
+ assert.equal(call('public',{},'wrong').code,'UNAUTHORIZED');assert.equal(call('public').data.participants.length,0);assert.ok(call('admin.participants.add',{participants:[{id:'p1',name:'Test'}]}).ok);assert.equal(call('public').data.participants.length,1);
+ const line={menuId:'duo-chicken-combo-meal',qty:1,selections:{sauce:['creamy-butter','salt-pepper']}};
+ assert.equal(call('submit',{participantId:'p1',requestId:'request-12345',transportSelf:false,lines:[line]}).ok,true);assert.equal(call('submit',{participantId:'p1',requestId:'request-12346',transportSelf:false,lines:[line]}).code,'DUPLICATE');assert.equal(call('admin.list').data.orders[0].total,60000);assert.ok(call('admin.participants.limit',{participantId:'p1',limit:150000}).ok);assert.equal(call('admin.list').data.participants[0].limit,150000);assert.ok(call('admin.participants.rename',{participantId:'p1',name:'New Name'}).ok);assert.equal(call('admin.list').data.orders[0].participantName,'New Name');assert.ok(call('admin.delete',{participantId:'p1'}).ok);assert.ok(call('admin.participants.remove',{participantId:'p1'}).ok);assert.equal(call('public').data.participants.length,0);assert.equal(locked,false);
+});

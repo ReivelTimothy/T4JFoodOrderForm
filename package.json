@@ -1,0 +1,14 @@
+{
+  "name": "bluewell-order",
+  "version": "0.3.4",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test tests/*.test.js",
+    "build:gas": "node scripts/build-gas.js",
+    "test:api": "node tests/api-smoke.js"
+  }
+}

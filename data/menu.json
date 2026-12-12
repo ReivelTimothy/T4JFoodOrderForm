@@ -1,0 +1,4675 @@
+{
+  "metadata": {
+    "source_file": "Bluewell Menu (1)(1).pdf",
+    "source_pages": 36,
+    "currency": "IDR",
+    "price_basis": "Prices shown in thousands of rupiah in source; converted to whole rupiah. Excludes tax and service.",
+    "event": {
+      "budget_per_person": 120000,
+      "tax_in_budget": false,
+      "service_in_budget": false,
+      "max_participants": 30,
+      "one_active_order_per_person": true
+    },
+    "charges": {
+      "government_tax_percent": 10,
+      "service_charge_percent": 5.5,
+      "calculation_order": "Not specified by source; no automatic tax calculation."
+    },
+    "sections": [
+      "Makanan",
+      "Minuman",
+      "Dessert"
+    ],
+    "menu_tag_legend": {
+      "mild": "Mild",
+      "spicy": "Spicy",
+      "extra_spicy": "Extra spicy",
+      "shrimp": "Shrimp",
+      "seafood": "Seafood",
+      "soy": "Soy",
+      "peanut": "Peanut",
+      "vegetarian_option_available": "Vegetarian option available"
+    },
+    "menu_tag_warning": "Tags are supplementary visual transcriptions, not exhaustive ingredient or allergen guarantees. Refer to original page and verify with restaurant. No tag does not mean allergen-free.",
+    "images_note": "Images are cropped directly from the source PDF and compressed to WebP. Shared references explicitly labeled. No generated or substitute food imagery. Actual dishes may differ. Use privately for event and obtain permission before public reuse.",
+    "non_order_information": {
+      "restaurant": "Bluewell Coffee Bandung Flagship Outlet",
+      "address": "Jl. Soekarno Hatta No. 364, Bandung, West Java, Indonesia 40235",
+      "phone": "+62 819-7611-110",
+      "website": "bluewell.co.id",
+      "buffet_minimum_pax": 25,
+      "rooms": [
+        {
+          "name": "Orca Room",
+          "capacity": 12,
+          "size_m2": 26
+        },
+        {
+          "name": "Beluga Room",
+          "capacity": 50,
+          "size_m2": 96
+        }
+      ]
+    },
+    "category_order": {
+      "Makanan": [
+        "Western",
+        "Asian",
+        "Nusantara",
+        "Rice & Noodles",
+        "Pasta",
+        "Power & Combo Meal",
+        "Salad & Soup",
+        "Small Bites"
+      ],
+      "Minuman": [
+        "Coffee",
+        "Non Coffee",
+        "Refreshing",
+        "Tea",
+        "Smoothie",
+        "Water",
+        "Kids Drink"
+      ],
+      "Dessert": [
+        "Signature",
+        "Ice Cream"
+      ]
+    },
+    "event_policy": "No breakfast, manual brew origin selection, optional additions or upgrades. Printed official variants are separate menu items. Coffee uses restaurant/panitia defaults.",
+    "counts": {
+      "total": 159,
+      "by_section": {
+        "Makanan": 94,
+        "Minuman": 59,
+        "Dessert": 6
+      },
+      "over_budget_base": 7
+    }
+  },
+  "items": [
+    {
+      "id": "grilled-sirloin-beef-steak",
+      "name": "Grilled Sirloin Beef Steak",
+      "section": "Makanan",
+      "category": "Western",
+      "price": 149000,
+      "currency": "IDR",
+      "description": "170g grilled beef sirloin, salad, potato and sauce of choice.",
+      "image": "images/makanan/grilled-sirloin-beef-steak.webp",
+      "image_type": "product",
+      "source_page": 24,
+      "options": [
+        {
+          "id": "potato",
+          "name": "Pilihan kentang",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "french-fries",
+              "name": "Kentang goreng (French Fries)",
+              "price_delta": 0
+            },
+            {
+              "id": "baby-potato",
+              "name": "Kentang kecil",
+              "price_delta": 0
+            },
+            {
+              "id": "mashed-potato",
+              "name": "Kentang tumbuk",
+              "price_delta": 0
+            }
+          ]
+        },
+        {
+          "id": "sauce",
+          "name": "Pilihan saus",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "mushroom-sauce",
+              "name": "Mushroom Sauce",
+              "price_delta": 0
+            },
+            {
+              "id": "blackpepper-sauce",
+              "name": "Blackpepper Sauce",
+              "price_delta": 0
+            },
+            {
+              "id": "bbq",
+              "name": "BBQ",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": true,
+      "source_image": "reference/page-24.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Western"
+    },
+    {
+      "id": "asian-style-bbq-us-short-plate-beef",
+      "name": "Asian Style BBQ US Short-Plate Beef",
+      "section": "Makanan",
+      "category": "Western",
+      "price": 179000,
+      "currency": "IDR",
+      "description": "Grilled US short-plate beef, scrambled eggs, mashed potatoes, broccoli, Asian BBQ sauce.",
+      "image": "images/makanan/asian-style-bbq-us-short-plate-beef.webp",
+      "image_type": "product",
+      "source_page": 24,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": true,
+      "source_image": "reference/page-24.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Western"
+    },
+    {
+      "id": "bbq-beef-bratwurst-fries",
+      "name": "BBQ Beef Bratwurst & Fries",
+      "section": "Makanan",
+      "category": "Western",
+      "price": 79000,
+      "currency": "IDR",
+      "description": "Beef bratwurst, salad, potato and sauce of choice.",
+      "image": "images/makanan/bbq-beef-bratwurst-fries.webp",
+      "image_type": "product",
+      "source_page": 24,
+      "options": [
+        {
+          "id": "potato",
+          "name": "Pilihan kentang",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "french-fries",
+              "name": "Kentang goreng (French Fries)",
+              "price_delta": 0
+            },
+            {
+              "id": "baby-potato",
+              "name": "Kentang kecil",
+              "price_delta": 0
+            },
+            {
+              "id": "mashed-potato",
+              "name": "Kentang tumbuk",
+              "price_delta": 0
+            }
+          ]
+        },
+        {
+          "id": "sauce",
+          "name": "Pilihan saus",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "mushroom-sauce",
+              "name": "Mushroom Sauce",
+              "price_delta": 0
+            },
+            {
+              "id": "blackpepper-sauce",
+              "name": "Blackpepper Sauce",
+              "price_delta": 0
+            },
+            {
+              "id": "bbq",
+              "name": "BBQ",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-24.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Western"
+    },
+    {
+      "id": "sous-vide-beef-tenderloin",
+      "name": "Sous-Vide Beef Tenderloin",
+      "section": "Makanan",
+      "category": "Western",
+      "price": 159000,
+      "currency": "IDR",
+      "description": "Grilled sous-vide tenderloin, salad, potato and sauce of choice.",
+      "image": "images/makanan/sous-vide-beef-tenderloin.webp",
+      "image_type": "product",
+      "source_page": 24,
+      "options": [
+        {
+          "id": "potato",
+          "name": "Pilihan kentang",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "french-fries",
+              "name": "Kentang goreng (French Fries)",
+              "price_delta": 0
+            },
+            {
+              "id": "baby-potato",
+              "name": "Kentang kecil",
+              "price_delta": 0
+            },
+            {
+              "id": "mashed-potato",
+              "name": "Kentang tumbuk",
+              "price_delta": 0
+            }
+          ]
+        },
+        {
+          "id": "sauce",
+          "name": "Pilihan saus",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "mushroom-sauce",
+              "name": "Mushroom Sauce",
+              "price_delta": 0
+            },
+            {
+              "id": "blackpepper-sauce",
+              "name": "Blackpepper Sauce",
+              "price_delta": 0
+            },
+            {
+              "id": "bbq",
+              "name": "BBQ",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": true,
+      "source_image": "reference/page-24.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Western"
+    },
+    {
+      "id": "japanese-miso-glazed-salmon",
+      "name": "Japanese Miso-Glazed Salmon",
+      "section": "Makanan",
+      "category": "Western",
+      "price": 145000,
+      "currency": "IDR",
+      "description": "Miso-marinated salmon, truffle miso sauce, carrots, broccoli, fried shimeji, mashed potatoes.",
+      "image": "images/makanan/japanese-miso-glazed-salmon.webp",
+      "image_type": "product",
+      "source_page": 25,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "seafood"
+      ],
+      "over_budget_base": true,
+      "source_image": "reference/page-25.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Western"
+    },
+    {
+      "id": "salmon-steak",
+      "name": "Salmon Steak",
+      "section": "Makanan",
+      "category": "Western",
+      "price": 139000,
+      "currency": "IDR",
+      "description": "Pan-seared salmon, salad, potato and sauce of choice.",
+      "image": "images/makanan/salmon-steak.webp",
+      "image_type": "product",
+      "source_page": 25,
+      "options": [
+        {
+          "id": "potato",
+          "name": "Pilihan kentang",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "french-fries",
+              "name": "Kentang goreng (French Fries)",
+              "price_delta": 0
+            },
+            {
+              "id": "baby-potato",
+              "name": "Kentang kecil",
+              "price_delta": 0
+            },
+            {
+              "id": "mashed-potato",
+              "name": "Kentang tumbuk",
+              "price_delta": 0
+            }
+          ]
+        },
+        {
+          "id": "sauce",
+          "name": "Pilihan saus",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "mushroom-sauce",
+              "name": "Mushroom Sauce",
+              "price_delta": 0
+            },
+            {
+              "id": "blackpepper-sauce",
+              "name": "Blackpepper Sauce",
+              "price_delta": 0
+            },
+            {
+              "id": "bbq",
+              "name": "BBQ",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "seafood"
+      ],
+      "over_budget_base": true,
+      "source_image": "reference/page-25.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Western"
+    },
+    {
+      "id": "japanese-steak",
+      "name": "Japanese Steak",
+      "section": "Makanan",
+      "category": "Western",
+      "price": 159000,
+      "currency": "IDR",
+      "description": "Sous-vide tenderloin, Japanese soy-radish sauce, grilled mushrooms, tomato, broccoli, potato or rice.",
+      "image": "images/makanan/japanese-steak.webp",
+      "image_type": "product",
+      "source_page": 25,
+      "options": [
+        {
+          "id": "side",
+          "name": "Pilihan pendamping",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "french-fries",
+              "name": "Kentang goreng (French Fries)",
+              "price_delta": 0
+            },
+            {
+              "id": "baby-potato",
+              "name": "Kentang kecil",
+              "price_delta": 0
+            },
+            {
+              "id": "mashed-potato",
+              "name": "Kentang tumbuk",
+              "price_delta": 0
+            },
+            {
+              "id": "rice",
+              "name": "Nasi",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": true,
+      "source_image": "reference/page-25.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Western"
+    },
+    {
+      "id": "roasted-chicken-leg",
+      "name": "Roasted Chicken Leg",
+      "section": "Makanan",
+      "category": "Western",
+      "price": 79000,
+      "currency": "IDR",
+      "description": "Roasted chicken leg, BBQ sauce, salad, potato of choice.",
+      "image": "images/makanan/roasted-chicken-leg.webp",
+      "image_type": "product",
+      "source_page": 25,
+      "options": [
+        {
+          "id": "potato",
+          "name": "Pilihan kentang",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "french-fries",
+              "name": "Kentang goreng (French Fries)",
+              "price_delta": 0
+            },
+            {
+              "id": "baby-potato",
+              "name": "Kentang kecil",
+              "price_delta": 0
+            },
+            {
+              "id": "mashed-potato",
+              "name": "Kentang tumbuk",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-25.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Western"
+    },
+    {
+      "id": "chicken-milanese",
+      "name": "Chicken Milanese",
+      "section": "Makanan",
+      "category": "Western",
+      "price": 79000,
+      "currency": "IDR",
+      "description": "Breaded chicken breast, garlic butter cream sauce, salad, potato of choice.",
+      "image": "images/makanan/chicken-milanese.webp",
+      "image_type": "product",
+      "source_page": 26,
+      "options": [
+        {
+          "id": "potato",
+          "name": "Pilihan kentang",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "french-fries",
+              "name": "Kentang goreng (French Fries)",
+              "price_delta": 0
+            },
+            {
+              "id": "baby-potato",
+              "name": "Kentang kecil",
+              "price_delta": 0
+            },
+            {
+              "id": "mashed-potato",
+              "name": "Kentang tumbuk",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-26.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Western"
+    },
+    {
+      "id": "chicken-pizzaiola",
+      "name": "Chicken Pizzaiola",
+      "section": "Makanan",
+      "category": "Western",
+      "price": 79000,
+      "currency": "IDR",
+      "description": "24-hour-brined chicken breast, pizzaiola sauce, pesto fusilli, potato of choice.",
+      "image": "images/makanan/chicken-pizzaiola.webp",
+      "image_type": "product",
+      "source_page": 26,
+      "options": [
+        {
+          "id": "potato",
+          "name": "Pilihan kentang",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "french-fries",
+              "name": "Kentang goreng (French Fries)",
+              "price_delta": 0
+            },
+            {
+              "id": "baby-potato",
+              "name": "Kentang kecil",
+              "price_delta": 0
+            },
+            {
+              "id": "mashed-potato",
+              "name": "Kentang tumbuk",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-26.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Western"
+    },
+    {
+      "id": "brined-chicken-steak",
+      "name": "Brined Chicken Steak",
+      "section": "Makanan",
+      "category": "Western",
+      "price": 75000,
+      "currency": "IDR",
+      "description": "Grilled brined chicken breast, salad, potato and sauce of choice.",
+      "image": "images/makanan/brined-chicken-steak.webp",
+      "image_type": "product",
+      "source_page": 26,
+      "options": [
+        {
+          "id": "potato",
+          "name": "Pilihan kentang",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "french-fries",
+              "name": "Kentang goreng (French Fries)",
+              "price_delta": 0
+            },
+            {
+              "id": "baby-potato",
+              "name": "Kentang kecil",
+              "price_delta": 0
+            },
+            {
+              "id": "mashed-potato",
+              "name": "Kentang tumbuk",
+              "price_delta": 0
+            }
+          ]
+        },
+        {
+          "id": "sauce",
+          "name": "Pilihan saus",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "mushroom-sauce",
+              "name": "Mushroom Sauce",
+              "price_delta": 0
+            },
+            {
+              "id": "blackpepper-sauce",
+              "name": "Blackpepper Sauce",
+              "price_delta": 0
+            },
+            {
+              "id": "bbq",
+              "name": "BBQ",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-26.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Western"
+    },
+    {
+      "id": "grilled-chicken-parmigiana",
+      "name": "Grilled Chicken Parmigiana",
+      "section": "Makanan",
+      "category": "Western",
+      "price": 89000,
+      "currency": "IDR",
+      "description": "Grilled chicken breast, marinara, salad, mozzarella, potato of choice.",
+      "image": "images/makanan/grilled-chicken-parmigiana.webp",
+      "image_type": "product",
+      "source_page": 26,
+      "options": [
+        {
+          "id": "potato",
+          "name": "Pilihan kentang",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "french-fries",
+              "name": "Kentang goreng (French Fries)",
+              "price_delta": 0
+            },
+            {
+              "id": "baby-potato",
+              "name": "Kentang kecil",
+              "price_delta": 0
+            },
+            {
+              "id": "mashed-potato",
+              "name": "Kentang tumbuk",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-26.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Western"
+    },
+    {
+      "id": "salmon-teriyaki",
+      "name": "Salmon Teriyaki",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 129000,
+      "currency": "IDR",
+      "description": "Grilled teriyaki salmon, teriyaki sauce, onsen egg, stir-fried vegetables, steamed rice.",
+      "image": "images/makanan/salmon-teriyaki.webp",
+      "image_type": "product",
+      "source_page": 29,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "seafood"
+      ],
+      "over_budget_base": true,
+      "source_image": "reference/page-29.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "aburi-gyu-karubi-rice",
+      "name": "Aburi Gyu-Karubi Rice",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 89000,
+      "currency": "IDR",
+      "description": "Aburi-seared sliced karubi beef, garlic shoyu, onsen egg, rice, garlic and chili oil.",
+      "image": "images/makanan/aburi-gyu-karubi-rice.webp",
+      "image_type": "product",
+      "source_page": 29,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-29.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "japanese-chicken-teriyaki",
+      "name": "Japanese Chicken Teriyaki",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 52000,
+      "currency": "IDR",
+      "description": "Crispy chicken chop, teriyaki sauce, onsen egg, stir-fried vegetables, crispy spinach, rice.",
+      "image": "images/makanan/japanese-chicken-teriyaki.webp",
+      "image_type": "product",
+      "source_page": 29,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-29.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "miso-glazed-grilled-chicken",
+      "name": "Miso-Glazed Grilled Chicken",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 49000,
+      "currency": "IDR",
+      "description": "Grilled chicken, Japanese miso sauce, egg, Asian salad, crispy spinach, rice.",
+      "image": "images/makanan/miso-glazed-grilled-chicken.webp",
+      "image_type": "product",
+      "source_page": 29,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-29.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "gyu-don",
+      "name": "Gyu-Don",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 89000,
+      "currency": "IDR",
+      "description": "US beef short-plate, original yakiniku sauce, onsen egg, rice.",
+      "image": "images/makanan/gyu-don.webp",
+      "image_type": "product",
+      "source_page": 29,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-29.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "thai-beef-basil",
+      "name": "Thai Beef Basil",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 69000,
+      "currency": "IDR",
+      "description": "Stir-fried ground beef with basil and chili, Asian salad, spring roll, sunny-side-up egg, rice.",
+      "image": "images/makanan/thai-beef-basil.webp",
+      "image_type": "product",
+      "source_page": 30,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "spicy"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-30.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "asian-style-dirty-rice",
+      "name": "Asian-Style Dirty Rice",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 52000,
+      "currency": "IDR",
+      "description": "Seasoned rice, grilled lemongrass chicken, coriander, spring onions, chili oil, lime, Asian salad, spring roll, egg.",
+      "image": "images/makanan/asian-style-dirty-rice.webp",
+      "image_type": "product",
+      "source_page": 30,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-30.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "vietnamese-lemongrass-chicken",
+      "name": "Vietnamese Lemongrass Chicken",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 49000,
+      "currency": "IDR",
+      "description": "Grilled lemongrass chicken, Asian salad, spring roll, sunny-side-up egg, rice, nuoc cham.",
+      "image": "images/makanan/vietnamese-lemongrass-chicken.webp",
+      "image_type": "product",
+      "source_page": 30,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-30.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "thai-beef-steak",
+      "name": "Thai Beef Steak",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 89000,
+      "currency": "IDR",
+      "description": "Grilled marinated tenderloin, Asian salad, spring roll, sunny-side-up egg, rice, nam jim jauw sauce.",
+      "image": "images/makanan/thai-beef-steak.webp",
+      "image_type": "product",
+      "source_page": 30,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-30.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "malaysian-creamy-butter-chicken",
+      "name": "Malaysian Creamy Butter Chicken",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Crispy fried chicken, creamy butter sauce, green chili, sunny-side-up egg, rice.",
+      "image": "images/makanan/malaysian-creamy-butter-chicken.webp",
+      "image_type": "product",
+      "source_page": 32,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "spicy"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-32.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "malaysian-chicken-chop",
+      "name": "Malaysian Chicken Chop",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 65000,
+      "currency": "IDR",
+      "description": "Boneless chicken thigh, mushroom gravy, mixed vegetables, fries or steamed rice.",
+      "image": "images/makanan/malaysian-chicken-chop.webp",
+      "image_type": "product",
+      "source_page": 32,
+      "options": [
+        {
+          "id": "side",
+          "name": "Pilihan pendamping",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "fries",
+              "name": "Kentang goreng",
+              "price_delta": 0
+            },
+            {
+              "id": "steamed-rice",
+              "name": "Nasi putih",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-32.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "singapore-chicken-curry",
+      "name": "Singapore Chicken Curry",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Breaded chicken cutlet, Singapore curry, stir-fried cabbage, sunny-side-up egg, rice.",
+      "image": "images/makanan/singapore-chicken-curry.webp",
+      "image_type": "product",
+      "source_page": 32,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "mild"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-32.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "laksa-fried-dory",
+      "name": "Laksa Fried Dory",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 65000,
+      "currency": "IDR",
+      "description": "Breaded dory, laksa curry, stir-fried cabbage, sunny-side-up egg, rice.",
+      "image": "images/makanan/laksa-fried-dory.webp",
+      "image_type": "product",
+      "source_page": 32,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "mild",
+        "seafood"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-32.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "hainanese-beef-charsiu-chiffon-rice",
+      "name": "Hainanese Beef Charsiu Chiffon Rice",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 89000,
+      "currency": "IDR",
+      "description": "Beef char siu, fluffy chiffon egg, spring onions, rice, Hainanese chili sauce.",
+      "image": "images/makanan/hainanese-beef-charsiu-chiffon-rice.webp",
+      "image_type": "product",
+      "source_page": 33,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-33.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "hongkong-crispy-chicken-chop",
+      "name": "Hongkong Crispy Chicken Chop",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Crispy chicken chop, sunny-side-up egg, spring onions, ginger oil, rice, Hainanese chili sauce.",
+      "image": "images/makanan/hongkong-crispy-chicken-chop.webp",
+      "image_type": "product",
+      "source_page": 33,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-33.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "salt-pepper-chicken-rice",
+      "name": "Salt & Pepper Chicken Rice",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Crispy chicken, salt, chili, garlic, spices, sunny-side-up egg, rice.",
+      "image": "images/makanan/salt-pepper-chicken-rice.webp",
+      "image_type": "product",
+      "source_page": 33,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "extra_spicy"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-33.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "oriental-orange-chicken",
+      "name": "Oriental Orange Chicken",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Crispy chicken with sweet and tangy orange sauce, sunny-side-up egg, rice.",
+      "image": "images/makanan/oriental-orange-chicken.webp",
+      "image_type": "product",
+      "source_page": 33,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-33.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "sambal-matah-chicken-rice",
+      "name": "Sambal Matah Chicken Rice",
+      "section": "Makanan",
+      "category": "Asian",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Crispy fried chicken, Balinese sambal matah, sunny-side-up egg, rice.",
+      "image": "images/makanan/sambal-matah-chicken-rice.webp",
+      "image_type": "product",
+      "source_page": 33,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "extra_spicy"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-33.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Asian"
+    },
+    {
+      "id": "bebek-goreng-bumbu-hitam",
+      "name": "Bebek Goreng Bumbu Hitam",
+      "section": "Makanan",
+      "category": "Nusantara",
+      "price": 115000,
+      "currency": "IDR",
+      "description": "Fried duck, Madura black spice paste, fried tofu & tempeh, steamed rice, sambal.",
+      "image": "images/makanan/bebek-goreng-bumbu-hitam.webp",
+      "image_type": "product",
+      "source_page": 20,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-20.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Nusantara"
+    },
+    {
+      "id": "bebek-betutu",
+      "name": "Bebek Betutu",
+      "section": "Makanan",
+      "category": "Nusantara",
+      "price": 115000,
+      "currency": "IDR",
+      "description": "Balinese betutu duck, lawar vegetables, steamed rice, sambal matah.",
+      "image": "images/makanan/bebek-betutu.webp",
+      "image_type": "product",
+      "source_page": 20,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-20.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Nusantara"
+    },
+    {
+      "id": "nasi-bakar-ayam-kecombrang",
+      "name": "Nasi Bakar Ayam Kecombrang",
+      "section": "Makanan",
+      "category": "Nusantara",
+      "price": 49000,
+      "currency": "IDR",
+      "description": "Kecombrang chicken rice wrapped in banana leaves, fried tofu, tempeh, sambal korek.",
+      "image": "images/makanan/nasi-bakar-ayam-kecombrang.webp",
+      "image_type": "product",
+      "source_page": 20,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-20.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Nusantara"
+    },
+    {
+      "id": "ayam-goreng-kremes",
+      "name": "Ayam Goreng Kremes",
+      "section": "Makanan",
+      "category": "Nusantara",
+      "price": 65000,
+      "currency": "IDR",
+      "description": "Fried chicken, crispy flakes, sweet soy-glazed tempeh, telur dadar, steamed rice, spicy garlic sambal.",
+      "image": "images/makanan/ayam-goreng-kremes.webp",
+      "image_type": "product",
+      "source_page": 20,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-20.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Nusantara"
+    },
+    {
+      "id": "ayam-bakar",
+      "name": "Ayam Bakar",
+      "section": "Makanan",
+      "category": "Nusantara",
+      "price": 65000,
+      "currency": "IDR",
+      "description": "Grilled chicken, crispy flakes, sweet soy-glazed tempeh, telur dadar, steamed rice, spicy garlic sambal.",
+      "image": "images/makanan/ayam-bakar.webp",
+      "image_type": "product",
+      "source_page": 20,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-20.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Nusantara"
+    },
+    {
+      "id": "ayam-bakar-jimbaran",
+      "name": "Ayam Bakar Jimbaran",
+      "section": "Makanan",
+      "category": "Nusantara",
+      "price": 62000,
+      "currency": "IDR",
+      "description": "Jimbaran grilled chicken, Balinese vegetables, fried tofu, tempeh, steamed rice, sambal matah.",
+      "image": "images/makanan/ayam-bakar-jimbaran.webp",
+      "image_type": "product",
+      "source_page": 20,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-20.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Nusantara"
+    },
+    {
+      "id": "soto-ayam-lamongan",
+      "name": "Soto Ayam Lamongan",
+      "section": "Makanan",
+      "category": "Nusantara",
+      "price": 46000,
+      "currency": "IDR",
+      "description": "Chicken broth, shredded chicken, boiled egg, vermicelli, bean sprouts, cabbage, tomatoes, koya, rice, pickles, crackers.",
+      "image": "images/makanan/soto-ayam-lamongan.webp",
+      "image_type": "product",
+      "source_page": 21,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-21.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Nusantara"
+    },
+    {
+      "id": "soto-betawi-ayam",
+      "name": "Soto Betawi – Ayam",
+      "section": "Makanan",
+      "category": "Nusantara",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Soto Betawi dengan ayam, kentang, tomat, nasi, acar dan kerupuk.",
+      "image": "images/makanan/soto-betawi.webp",
+      "image_type": "shared_reference",
+      "source_page": 21,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-21.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Nusantara",
+      "source_menu_id": "soto-betawi"
+    },
+    {
+      "id": "soto-betawi-sapi",
+      "name": "Soto Betawi – Sapi",
+      "section": "Makanan",
+      "category": "Nusantara",
+      "price": 65000,
+      "currency": "IDR",
+      "description": "Soto Betawi dengan sapi, kentang, tomat, nasi, acar dan kerupuk.",
+      "image": "images/makanan/soto-betawi.webp",
+      "image_type": "shared_reference",
+      "source_page": 21,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-21.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Nusantara",
+      "source_menu_id": "soto-betawi"
+    },
+    {
+      "id": "tongseng-ayam",
+      "name": "Tongseng – Ayam",
+      "section": "Makanan",
+      "category": "Nusantara",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Tongseng ayam dengan sayuran, nasi, acar dan kerupuk.",
+      "image": "images/makanan/tongseng.webp",
+      "image_type": "shared_reference",
+      "source_page": 21,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-21.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Nusantara",
+      "source_menu_id": "tongseng"
+    },
+    {
+      "id": "tongseng-sapi",
+      "name": "Tongseng – Sapi",
+      "section": "Makanan",
+      "category": "Nusantara",
+      "price": 65000,
+      "currency": "IDR",
+      "description": "Tongseng sapi dengan sayuran, nasi, acar dan kerupuk.",
+      "image": "images/makanan/tongseng.webp",
+      "image_type": "shared_reference",
+      "source_page": 21,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-21.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Nusantara",
+      "source_menu_id": "tongseng"
+    },
+    {
+      "id": "nasi-daun-jeruk-cumi-mercon",
+      "name": "Nasi Daun Jeruk Cumi Mercon",
+      "section": "Makanan",
+      "category": "Nusantara",
+      "price": 59000,
+      "currency": "IDR",
+      "description": "Kaffir lime rice, spicy squid, telur dadar, crispy watercress, sweet soy-glazed tempeh, crispy flakes.",
+      "image": "images/makanan/nasi-daun-jeruk-cumi-mercon.webp",
+      "image_type": "product",
+      "source_page": 21,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "extra_spicy"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-21.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Nusantara"
+    },
+    {
+      "id": "nasi-campur-bali",
+      "name": "Nasi Campur Bali",
+      "section": "Makanan",
+      "category": "Nusantara",
+      "price": 59000,
+      "currency": "IDR",
+      "description": "Betutu fried chicken, balado egg, lawar vegetables, crispy chicken skin, sweet soy tempeh, sambal matah, rice.",
+      "image": "images/makanan/nasi-campur-bali.webp",
+      "image_type": "product",
+      "source_page": 21,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-21.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Nusantara"
+    },
+    {
+      "id": "nasi-campur-oseng-sapi",
+      "name": "Nasi Campur Oseng Sapi",
+      "section": "Makanan",
+      "category": "Nusantara",
+      "price": 69000,
+      "currency": "IDR",
+      "description": "Stir-fried beef in spicy sweet soy sauce, crispy watercress, rice.",
+      "image": "images/makanan/nasi-campur-oseng-sapi.webp",
+      "image_type": "product",
+      "source_page": 21,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "mild"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-21.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Nusantara"
+    },
+    {
+      "id": "malaysian-bee-hoon-mie-goreng-bee-hoon",
+      "name": "Malaysian Bee-Hoon",
+      "section": "Makanan",
+      "category": "Rice & Noodles",
+      "price": 59000,
+      "currency": "IDR",
+      "description": "Mie atau bihun goreng gaya Malaysia dengan udang, bakso ikan, telur, acar dan kerupuk.",
+      "image": "images/makanan/malaysian-bee-hoon-mie-goreng.webp",
+      "image_type": "shared_reference",
+      "source_page": 18,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "shrimp"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-18.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Rice & Noodles",
+      "source_menu_id": "malaysian-bee-hoon-mie-goreng"
+    },
+    {
+      "id": "malaysian-bee-hoon-mie-goreng-mie-goreng",
+      "name": "Malaysian Mie Goreng",
+      "section": "Makanan",
+      "category": "Rice & Noodles",
+      "price": 59000,
+      "currency": "IDR",
+      "description": "Mie atau bihun goreng gaya Malaysia dengan udang, bakso ikan, telur, acar dan kerupuk.",
+      "image": "images/makanan/malaysian-bee-hoon-mie-goreng.webp",
+      "image_type": "shared_reference",
+      "source_page": 18,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "shrimp"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-18.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Rice & Noodles",
+      "source_menu_id": "malaysian-bee-hoon-mie-goreng"
+    },
+    {
+      "id": "mie-goreng-jawa",
+      "name": "Mie Goreng Jawa",
+      "section": "Makanan",
+      "category": "Rice & Noodles",
+      "price": 42000,
+      "currency": "IDR",
+      "description": "Indonesian fried noodles, chicken, beef meatballs, vegetables, sunny-side-up egg, pickles, crackers.",
+      "image": "images/makanan/mie-goreng-jawa.webp",
+      "image_type": "product",
+      "source_page": 18,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-18.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Rice & Noodles"
+    },
+    {
+      "id": "char-kway-teow",
+      "name": "Char Kway Teow",
+      "section": "Makanan",
+      "category": "Rice & Noodles",
+      "price": 59000,
+      "currency": "IDR",
+      "description": "Stir-fried flat rice noodles, shrimp, fish balls, egg, pickles, crackers.",
+      "image": "images/makanan/char-kway-teow.webp",
+      "image_type": "product",
+      "source_page": 18,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "shrimp"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-18.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Rice & Noodles"
+    },
+    {
+      "id": "nasi-gila",
+      "name": "Nasi Gila",
+      "section": "Makanan",
+      "category": "Rice & Noodles",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Beef meatballs, beef bratwurst, chicken siomai, egg, pickles, crackers.",
+      "image": "images/makanan/nasi-gila.webp",
+      "image_type": "product",
+      "source_page": 18,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "mild"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-18.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Rice & Noodles"
+    },
+    {
+      "id": "nasi-goreng-seafood-balacan",
+      "name": "Nasi Goreng Seafood Balacan",
+      "section": "Makanan",
+      "category": "Rice & Noodles",
+      "price": 69000,
+      "currency": "IDR",
+      "description": "Balacan fried rice, shrimp, fish balls, sunny-side-up egg, pickles, crackers.",
+      "image": "images/makanan/nasi-goreng-seafood-balacan.webp",
+      "image_type": "product",
+      "source_page": 19,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "spicy",
+        "shrimp"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-19.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Rice & Noodles"
+    },
+    {
+      "id": "nasi-goreng-nusantara",
+      "name": "Nasi Goreng Nusantara",
+      "section": "Makanan",
+      "category": "Rice & Noodles",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Indonesian fried rice, chicken, beef meatballs, vegetables, sunny-side-up egg, pickles, crackers.",
+      "image": "images/makanan/nasi-goreng-nusantara.webp",
+      "image_type": "product",
+      "source_page": 19,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-19.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Rice & Noodles"
+    },
+    {
+      "id": "nasi-goreng-sapi-cabe-ijo",
+      "name": "Nasi Goreng Sapi Cabe Ijo",
+      "section": "Makanan",
+      "category": "Rice & Noodles",
+      "price": 69000,
+      "currency": "IDR",
+      "description": "Fried rice, beef, beef meatballs, green chili, sunny-side-up egg, pickles, crackers.",
+      "image": "images/makanan/nasi-goreng-sapi-cabe-ijo.webp",
+      "image_type": "product",
+      "source_page": 19,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "spicy"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-19.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Rice & Noodles"
+    },
+    {
+      "id": "nasi-goreng-karaage-sambal-matah",
+      "name": "Nasi Goreng Karaage Sambal Matah",
+      "section": "Makanan",
+      "category": "Rice & Noodles",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Fried rice, karaage chicken, sambal matah, sunny-side-up egg, pickles, crackers.",
+      "image": "images/makanan/nasi-goreng-karaage-sambal-matah.webp",
+      "image_type": "product",
+      "source_page": 19,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-19.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Rice & Noodles"
+    },
+    {
+      "id": "truffle-salmon-fried-rice",
+      "name": "Truffle Salmon Fried Rice",
+      "section": "Makanan",
+      "category": "Rice & Noodles",
+      "price": 85000,
+      "currency": "IDR",
+      "description": "Truffle fried rice, salmon, sunny-side-up egg, pickles, crackers.",
+      "image": "images/makanan/truffle-salmon-fried-rice.webp",
+      "image_type": "product",
+      "source_page": 19,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-19.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Rice & Noodles"
+    },
+    {
+      "id": "chilli-oil-fried-rice-with-shrimp",
+      "name": "Chilli Oil Fried Rice with Shrimp",
+      "section": "Makanan",
+      "category": "Rice & Noodles",
+      "price": 69000,
+      "currency": "IDR",
+      "description": "Chilli oil fried rice, shrimp, fish balls, telur dadar, pickles, crackers.",
+      "image": "images/makanan/chilli-oil-fried-rice-with-shrimp.webp",
+      "image_type": "product",
+      "source_page": 19,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "spicy",
+        "shrimp"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-19.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Rice & Noodles"
+    },
+    {
+      "id": "japanese-wafu-pasta",
+      "name": "Japanese Wafu Pasta",
+      "section": "Makanan",
+      "category": "Pasta",
+      "price": 69000,
+      "currency": "IDR",
+      "description": "Soy butter sauce, beef bratwurst, sliced beef brisket, shimeji, spinach, sous-vide egg, spaghetti.",
+      "image": "images/makanan/japanese-wafu-pasta.webp",
+      "image_type": "product",
+      "source_page": 22,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-22.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Pasta"
+    },
+    {
+      "id": "japanese-nori-pasta-chicken",
+      "name": "Japanese Nori Pasta – Chicken",
+      "section": "Makanan",
+      "category": "Pasta",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Spaghetti dengan saus soy butter Jepang, nori, dan Chicken.",
+      "image": "images/makanan/japanese-nori-pasta.webp",
+      "image_type": "shared_reference",
+      "source_page": 22,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-22.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Pasta",
+      "source_menu_id": "japanese-nori-pasta"
+    },
+    {
+      "id": "japanese-nori-pasta-salmon",
+      "name": "Japanese Nori Pasta – Salmon",
+      "section": "Makanan",
+      "category": "Pasta",
+      "price": 79000,
+      "currency": "IDR",
+      "description": "Spaghetti dengan saus soy butter Jepang, nori, dan Salmon.",
+      "image": "images/makanan/japanese-nori-pasta.webp",
+      "image_type": "shared_reference",
+      "source_page": 22,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-22.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Pasta",
+      "source_menu_id": "japanese-nori-pasta"
+    },
+    {
+      "id": "aglio-olio-chicken",
+      "name": "Aglio Olio – Chicken",
+      "section": "Makanan",
+      "category": "Pasta",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Spaghetti dengan saus garlic butter dan Chicken.",
+      "image": "images/makanan/aglio-olio.webp",
+      "image_type": "shared_reference",
+      "source_page": 22,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "mild"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-22.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Pasta",
+      "source_menu_id": "aglio-olio"
+    },
+    {
+      "id": "aglio-olio-salmon",
+      "name": "Aglio Olio – Salmon",
+      "section": "Makanan",
+      "category": "Pasta",
+      "price": 79000,
+      "currency": "IDR",
+      "description": "Spaghetti dengan saus garlic butter dan Salmon.",
+      "image": "images/makanan/aglio-olio.webp",
+      "image_type": "shared_reference",
+      "source_page": 22,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "mild"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-22.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Pasta",
+      "source_menu_id": "aglio-olio"
+    },
+    {
+      "id": "creamy-tomato-shrimp-pasta",
+      "name": "Creamy Tomato Shrimp Pasta",
+      "section": "Makanan",
+      "category": "Pasta",
+      "price": 79000,
+      "currency": "IDR",
+      "description": "Creamy tomato sauce, shrimp, sliced cheese, spaghetti.",
+      "image": "images/makanan/creamy-tomato-shrimp-pasta.webp",
+      "image_type": "product",
+      "source_page": 22,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "shrimp"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-22.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Pasta"
+    },
+    {
+      "id": "beef-bolognese-cheese-pasta",
+      "name": "Beef Bolognese Cheese Pasta",
+      "section": "Makanan",
+      "category": "Pasta",
+      "price": 69000,
+      "currency": "IDR",
+      "description": "Bolognese tomato sauce, minced beef, onions, cheese, spaghetti.",
+      "image": "images/makanan/beef-bolognese-cheese-pasta.webp",
+      "image_type": "product",
+      "source_page": 22,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-22.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Pasta"
+    },
+    {
+      "id": "mushroom-truffle-pasta",
+      "name": "Mushroom Truffle Pasta",
+      "section": "Makanan",
+      "category": "Pasta",
+      "price": 85000,
+      "currency": "IDR",
+      "description": "Creamy truffle mushroom sauce, champignon mushrooms, spaghetti.",
+      "image": "images/makanan/mushroom-truffle-pasta.webp",
+      "image_type": "product",
+      "source_page": 23,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "vegetarian_option_available"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-23.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Pasta"
+    },
+    {
+      "id": "triple-cheese-mac-cheese",
+      "name": "Triple Cheese Mac & Cheese",
+      "section": "Makanan",
+      "category": "Pasta",
+      "price": 54000,
+      "currency": "IDR",
+      "description": "Macaroni, saus tiga keju, smoked beef, dan parmesan (tanpa tambahan bratwurst).",
+      "image": "images/makanan/triple-cheese-mac-cheese.webp",
+      "image_type": "product",
+      "source_page": 23,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-23.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Pasta"
+    },
+    {
+      "id": "beef-mushroom-creamy-pasta",
+      "name": "Beef & Mushroom Creamy Pasta",
+      "section": "Makanan",
+      "category": "Pasta",
+      "price": 57000,
+      "currency": "IDR",
+      "description": "Creamy Alfredo sauce, smoked beef, champignon mushrooms, parmesan, parsley, spaghetti.",
+      "image": "images/makanan/beef-mushroom-creamy-pasta.webp",
+      "image_type": "product",
+      "source_page": 23,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-23.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Pasta"
+    },
+    {
+      "id": "chicken-breast-power-meal",
+      "name": "Chicken Breast Power Meal",
+      "section": "Makanan",
+      "category": "Power & Combo Meal",
+      "price": 79000,
+      "currency": "IDR",
+      "description": "200 gram ayam dengan pilihan bumbu, telur, dan karbohidrat.",
+      "image": "images/makanan/chicken-breast-power-meal.webp",
+      "image_type": "product",
+      "source_page": 28,
+      "options": [
+        {
+          "id": "cooking-method",
+          "name": "Pilihan bumbu",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "bakar-jimbaran",
+              "name": "Bakar Jimbaran",
+              "price_delta": 0,
+              "image": "images/shared/power-bakar-jimbaran.webp",
+              "menu_tags": []
+            },
+            {
+              "id": "creamy-butter",
+              "name": "Creamy Butter",
+              "price_delta": 0,
+              "image": "images/shared/power-creamy-butter.webp",
+              "menu_tags": [
+                "spicy"
+              ]
+            },
+            {
+              "id": "oriental-orange",
+              "name": "Oriental Orange",
+              "price_delta": 0,
+              "image": "images/shared/power-oriental-orange.webp",
+              "menu_tags": []
+            },
+            {
+              "id": "lemon-butter",
+              "name": "Lemon Butter",
+              "price_delta": 0,
+              "image": "images/shared/power-lemon-butter.webp",
+              "menu_tags": []
+            },
+            {
+              "id": "garlic-miso-butter",
+              "name": "Garlic Miso Butter",
+              "price_delta": 0,
+              "image": "images/shared/power-garlic-miso-butter.webp",
+              "menu_tags": []
+            }
+          ]
+        },
+        {
+          "id": "egg-selection",
+          "name": "Pilihan telur",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "fried",
+              "name": "Telur goreng",
+              "price_delta": 0
+            },
+            {
+              "id": "sunnyside",
+              "name": "Telur mata sapi",
+              "price_delta": 0
+            },
+            {
+              "id": "boiled",
+              "name": "Telur rebus",
+              "price_delta": 0
+            },
+            {
+              "id": "telur-dadar",
+              "name": "Telur Dadar",
+              "price_delta": 0
+            },
+            {
+              "id": "onsen",
+              "name": "Telur onsen (setengah matang)",
+              "price_delta": 0
+            }
+          ]
+        },
+        {
+          "id": "carbs-selection",
+          "name": "Pilihan karbohidrat",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "rice",
+              "name": "Nasi",
+              "price_delta": 0
+            },
+            {
+              "id": "mashed-potatoes",
+              "name": "Kentang tumbuk",
+              "price_delta": 0
+            },
+            {
+              "id": "fried-baby-potatoes",
+              "name": "Kentang kecil goreng",
+              "price_delta": 0
+            },
+            {
+              "id": "boiled-baby-potatoes",
+              "name": "Kentang kecil rebus",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-28.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Power Meal"
+    },
+    {
+      "id": "duo-chicken-combo-meal",
+      "name": "Duo Chicken Combo Meal",
+      "section": "Makanan",
+      "category": "Power & Combo Meal",
+      "price": 60000,
+      "currency": "IDR",
+      "description": "Disajikan dengan nasi putih dan telur. Pilih dua saus berbeda.",
+      "image": "images/shared/combo-meal.webp",
+      "image_type": "shared_reference",
+      "source_page": 31,
+      "options": [
+        {
+          "id": "sauce",
+          "name": "Pilihan saus",
+          "min_select": 2,
+          "max_select": 2,
+          "choices": [
+            {
+              "id": "creamy-butter",
+              "name": "Creamy Butter",
+              "price_delta": 0,
+              "image": "images/shared/combo-creamy-butter.webp",
+              "menu_tags": [
+                "spicy"
+              ]
+            },
+            {
+              "id": "salt-pepper",
+              "name": "Salt Pepper",
+              "price_delta": 0,
+              "image": "images/shared/combo-salt-pepper.webp",
+              "menu_tags": [
+                "extra_spicy"
+              ]
+            },
+            {
+              "id": "oriental-orange",
+              "name": "Oriental Orange",
+              "price_delta": 0,
+              "image": "images/shared/combo-oriental-orange.webp",
+              "menu_tags": []
+            },
+            {
+              "id": "laksa",
+              "name": "Laksa",
+              "price_delta": 0,
+              "image": "images/shared/combo-laksa.webp",
+              "menu_tags": [
+                "mild"
+              ]
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-31.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Combo Meal"
+    },
+    {
+      "id": "duo-mix-combo-meal",
+      "name": "Duo Mix Combo Meal",
+      "section": "Makanan",
+      "category": "Power & Combo Meal",
+      "price": 65000,
+      "currency": "IDR",
+      "description": "Disajikan dengan nasi putih dan telur. Pilih dua saus berbeda.",
+      "image": "images/shared/combo-meal.webp",
+      "image_type": "shared_reference",
+      "source_page": 31,
+      "options": [
+        {
+          "id": "sauce",
+          "name": "Pilihan saus",
+          "min_select": 2,
+          "max_select": 2,
+          "choices": [
+            {
+              "id": "creamy-butter",
+              "name": "Creamy Butter",
+              "price_delta": 0,
+              "image": "images/shared/combo-creamy-butter.webp",
+              "menu_tags": [
+                "spicy"
+              ]
+            },
+            {
+              "id": "salt-pepper",
+              "name": "Salt Pepper",
+              "price_delta": 0,
+              "image": "images/shared/combo-salt-pepper.webp",
+              "menu_tags": [
+                "extra_spicy"
+              ]
+            },
+            {
+              "id": "oriental-orange",
+              "name": "Oriental Orange",
+              "price_delta": 0,
+              "image": "images/shared/combo-oriental-orange.webp",
+              "menu_tags": []
+            },
+            {
+              "id": "laksa",
+              "name": "Laksa",
+              "price_delta": 0,
+              "image": "images/shared/combo-laksa.webp",
+              "menu_tags": [
+                "mild"
+              ]
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-31.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Combo Meal"
+    },
+    {
+      "id": "duo-fish-combo-meal",
+      "name": "Duo Fish Combo Meal",
+      "section": "Makanan",
+      "category": "Power & Combo Meal",
+      "price": 70000,
+      "currency": "IDR",
+      "description": "Disajikan dengan nasi putih dan telur. Pilih dua saus berbeda.",
+      "image": "images/shared/combo-meal.webp",
+      "image_type": "shared_reference",
+      "source_page": 31,
+      "options": [
+        {
+          "id": "sauce",
+          "name": "Pilihan saus",
+          "min_select": 2,
+          "max_select": 2,
+          "choices": [
+            {
+              "id": "creamy-butter",
+              "name": "Creamy Butter",
+              "price_delta": 0,
+              "image": "images/shared/combo-creamy-butter.webp",
+              "menu_tags": [
+                "spicy"
+              ]
+            },
+            {
+              "id": "salt-pepper",
+              "name": "Salt Pepper",
+              "price_delta": 0,
+              "image": "images/shared/combo-salt-pepper.webp",
+              "menu_tags": [
+                "extra_spicy"
+              ]
+            },
+            {
+              "id": "oriental-orange",
+              "name": "Oriental Orange",
+              "price_delta": 0,
+              "image": "images/shared/combo-oriental-orange.webp",
+              "menu_tags": []
+            },
+            {
+              "id": "laksa",
+              "name": "Laksa",
+              "price_delta": 0,
+              "image": "images/shared/combo-laksa.webp",
+              "menu_tags": [
+                "mild"
+              ]
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-31.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Combo Meal"
+    },
+    {
+      "id": "double-xl-combo-meal",
+      "name": "Double XL Combo Meal",
+      "section": "Makanan",
+      "category": "Power & Combo Meal",
+      "price": 89000,
+      "currency": "IDR",
+      "description": "Disajikan dengan nasi putih dan telur. Pilih dua saus berbeda.",
+      "image": "images/shared/combo-meal.webp",
+      "image_type": "shared_reference",
+      "source_page": 31,
+      "options": [
+        {
+          "id": "sauce",
+          "name": "Pilihan saus",
+          "min_select": 2,
+          "max_select": 2,
+          "choices": [
+            {
+              "id": "creamy-butter",
+              "name": "Creamy Butter",
+              "price_delta": 0,
+              "image": "images/shared/combo-creamy-butter.webp",
+              "menu_tags": [
+                "spicy"
+              ]
+            },
+            {
+              "id": "salt-pepper",
+              "name": "Salt Pepper",
+              "price_delta": 0,
+              "image": "images/shared/combo-salt-pepper.webp",
+              "menu_tags": [
+                "extra_spicy"
+              ]
+            },
+            {
+              "id": "oriental-orange",
+              "name": "Oriental Orange",
+              "price_delta": 0,
+              "image": "images/shared/combo-oriental-orange.webp",
+              "menu_tags": []
+            },
+            {
+              "id": "laksa",
+              "name": "Laksa",
+              "price_delta": 0,
+              "image": "images/shared/combo-laksa.webp",
+              "menu_tags": [
+                "mild"
+              ]
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "requires_confirmation": true,
+      "source_image": "reference/page-31.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Combo Meal"
+    },
+    {
+      "id": "thai-beef-salad-plain",
+      "name": "Thai Salad – Plain",
+      "section": "Makanan",
+      "category": "Salad & Soup",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Salad sayuran dengan Thai dressing (tanpa daging sapi).",
+      "image": "images/makanan/thai-beef-salad.webp",
+      "image_type": "shared_reference",
+      "source_page": 27,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "vegetarian_option_available"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-27.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Salad & Soup",
+      "source_menu_id": "thai-beef-salad"
+    },
+    {
+      "id": "thai-beef-salad-beef",
+      "name": "Thai Beef Salad – Beef",
+      "section": "Makanan",
+      "category": "Salad & Soup",
+      "price": 89000,
+      "currency": "IDR",
+      "description": "Salad sayuran dengan Thai dressing dan daging sapi.",
+      "image": "images/makanan/thai-beef-salad.webp",
+      "image_type": "shared_reference",
+      "source_page": 27,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "vegetarian_option_available"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-27.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Salad & Soup",
+      "source_menu_id": "thai-beef-salad"
+    },
+    {
+      "id": "japanese-wakame-salad-plain",
+      "name": "Japanese Wakame Salad – Plain",
+      "section": "Makanan",
+      "category": "Salad & Soup",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Salad wakame dengan Japanese soy dressing (tanpa salmon).",
+      "image": "images/makanan/japanese-wakame-salad.webp",
+      "image_type": "shared_reference",
+      "source_page": 27,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "vegetarian_option_available",
+        "seafood"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-27.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Salad & Soup",
+      "source_menu_id": "japanese-wakame-salad"
+    },
+    {
+      "id": "japanese-wakame-salad-salmon",
+      "name": "Japanese Wakame Salad – Salmon",
+      "section": "Makanan",
+      "category": "Salad & Soup",
+      "price": 85000,
+      "currency": "IDR",
+      "description": "Salad wakame dengan Japanese soy dressing dan salmon.",
+      "image": "images/makanan/japanese-wakame-salad.webp",
+      "image_type": "shared_reference",
+      "source_page": 27,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "vegetarian_option_available",
+        "seafood"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-27.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Salad & Soup",
+      "source_menu_id": "japanese-wakame-salad"
+    },
+    {
+      "id": "grilled-chicken-caesar-salad-plain",
+      "name": "Caesar Salad – Plain",
+      "section": "Makanan",
+      "category": "Salad & Soup",
+      "price": 60000,
+      "currency": "IDR",
+      "description": "Salad dengan Caesar dressing, parmesan, dan crouton (tanpa ayam).",
+      "image": "images/makanan/grilled-chicken-caesar-salad.webp",
+      "image_type": "shared_reference",
+      "source_page": 27,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "vegetarian_option_available"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-27.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Salad & Soup",
+      "source_menu_id": "grilled-chicken-caesar-salad"
+    },
+    {
+      "id": "grilled-chicken-caesar-salad-chicken",
+      "name": "Grilled Chicken Caesar Salad – Chicken",
+      "section": "Makanan",
+      "category": "Salad & Soup",
+      "price": 75000,
+      "currency": "IDR",
+      "description": "Salad dengan Caesar dressing, parmesan, dan crouton serta ayam panggang.",
+      "image": "images/makanan/grilled-chicken-caesar-salad.webp",
+      "image_type": "shared_reference",
+      "source_page": 27,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "vegetarian_option_available"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-27.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Salad & Soup",
+      "source_menu_id": "grilled-chicken-caesar-salad"
+    },
+    {
+      "id": "mixed-salad-with-balsamic-vinaigrette",
+      "name": "Mixed Salad with Balsamic Vinaigrette",
+      "section": "Makanan",
+      "category": "Salad & Soup",
+      "price": 45000,
+      "currency": "IDR",
+      "description": "Lettuce, lollo rosso, endive, cherry tomatoes, balsamic vinaigrette, olive oil.",
+      "image": "images/makanan/mixed-salad-with-balsamic-vinaigrette.webp",
+      "image_type": "product",
+      "source_page": 27,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "vegetarian_option_available"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-27.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Salad & Soup"
+    },
+    {
+      "id": "sweet-corn-soup",
+      "name": "Sweet Corn Soup",
+      "section": "Makanan",
+      "category": "Salad & Soup",
+      "price": 25000,
+      "currency": "IDR",
+      "description": "Creamy sweet corn soup.",
+      "image": "images/makanan/sweet-corn-soup.webp",
+      "image_type": "product",
+      "source_page": 27,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "vegetarian_option_available"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-27.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Salad & Soup"
+    },
+    {
+      "id": "creamy-tomato",
+      "name": "Creamy Tomato",
+      "section": "Makanan",
+      "category": "Salad & Soup",
+      "price": 30000,
+      "currency": "IDR",
+      "description": "Smooth creamy tomato soup.",
+      "image": "images/makanan/creamy-tomato.webp",
+      "image_type": "product",
+      "source_page": 27,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "vegetarian_option_available"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-27.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Salad & Soup"
+    },
+    {
+      "id": "mushroom-soup",
+      "name": "Mushroom Soup",
+      "section": "Makanan",
+      "category": "Salad & Soup",
+      "price": 30000,
+      "currency": "IDR",
+      "description": "Creamy mushroom soup.",
+      "image": "images/makanan/mushroom-soup.webp",
+      "image_type": "product",
+      "source_page": 27,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "vegetarian_option_available"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-27.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Salad & Soup"
+    },
+    {
+      "id": "singapore-style-chicken-satay",
+      "name": "Singapore-Style Chicken Satay",
+      "section": "Makanan",
+      "category": "Small Bites",
+      "price": 42000,
+      "currency": "IDR",
+      "description": "Asian-marinated chicken satay, cucumber, peanut sauce.",
+      "image": "images/makanan/singapore-style-chicken-satay.webp",
+      "image_type": "product",
+      "source_page": 16,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "peanut"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-16.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Small Bites"
+    },
+    {
+      "id": "truffle-parmesan-fries",
+      "name": "Truffle Parmesan Fries",
+      "section": "Makanan",
+      "category": "Small Bites",
+      "price": 42000,
+      "currency": "IDR",
+      "description": "Hand-cut fries, truffle oil, mushroom duxelles, parmesan.",
+      "image": "images/makanan/truffle-parmesan-fries.webp",
+      "image_type": "product",
+      "source_page": 16,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-16.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Small Bites"
+    },
+    {
+      "id": "okonomiyaki-style-chicken-popcorn",
+      "name": "Okonomiyaki-Style Chicken Popcorn",
+      "section": "Makanan",
+      "category": "Small Bites",
+      "price": 37000,
+      "currency": "IDR",
+      "description": "Crispy fried chicken, tonkatsu sauce, mayonnaise, bonito flakes, aonori.",
+      "image": "images/makanan/okonomiyaki-style-chicken-popcorn.webp",
+      "image_type": "product",
+      "source_page": 16,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "seafood"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-16.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Small Bites"
+    },
+    {
+      "id": "tahu-cabe-garam",
+      "name": "Tahu Cabe Garam",
+      "section": "Makanan",
+      "category": "Small Bites",
+      "price": 35000,
+      "currency": "IDR",
+      "description": "Crispy fried tofu with salt, chili, garlic, spices.",
+      "image": "images/makanan/tahu-cabe-garam.webp",
+      "image_type": "product",
+      "source_page": 16,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "spicy",
+        "vegetarian_option_available"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-16.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Small Bites"
+    },
+    {
+      "id": "fried-fish-chips",
+      "name": "Fried Fish & Chips",
+      "section": "Makanan",
+      "category": "Small Bites",
+      "price": 50000,
+      "currency": "IDR",
+      "description": "Breaded dory, hand-cut fries, tartar sauce.",
+      "image": "images/makanan/fried-fish-chips.webp",
+      "image_type": "product",
+      "source_page": 16,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "seafood"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-16.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Small Bites"
+    },
+    {
+      "id": "two-way-potato",
+      "name": "Two-Way Potato",
+      "section": "Makanan",
+      "category": "Small Bites",
+      "price": 35000,
+      "currency": "IDR",
+      "description": "Hand-cut fries, potato chips, honey mustard, mayonnaise.",
+      "image": "images/makanan/two-way-potato.webp",
+      "image_type": "product",
+      "source_page": 16,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "vegetarian_option_available"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-16.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Small Bites"
+    },
+    {
+      "id": "korean-spicy-chicken-loaded-fries",
+      "name": "Korean Spicy Chicken Loaded Fries",
+      "section": "Makanan",
+      "category": "Small Bites",
+      "price": 37000,
+      "currency": "IDR",
+      "description": "Hand-cut fries, Korean spicy chicken, garlic, spicy sauce, cheese sauce.",
+      "image": "images/makanan/korean-spicy-chicken-loaded-fries.webp",
+      "image_type": "product",
+      "source_page": 16,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "spicy",
+        "soy"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-16.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Small Bites"
+    },
+    {
+      "id": "beef-bolognese-loaded-fries",
+      "name": "Beef Bolognese Loaded Fries",
+      "section": "Makanan",
+      "category": "Small Bites",
+      "price": 45000,
+      "currency": "IDR",
+      "description": "Hand-cut fries, beef bolognese, cheese sauce, sour cream.",
+      "image": "images/makanan/beef-bolognese-loaded-fries.webp",
+      "image_type": "product",
+      "source_page": 16,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "soy"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-16.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Small Bites"
+    },
+    {
+      "id": "fried-dimsum",
+      "name": "Fried Dimsum",
+      "section": "Makanan",
+      "category": "Small Bites",
+      "price": 35000,
+      "currency": "IDR",
+      "description": "Fried chicken & shrimp siomai, chicken & shrimp wontons, dimsum sauce.",
+      "image": "images/makanan/fried-dimsum.webp",
+      "image_type": "product",
+      "source_page": 17,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "shrimp",
+        "seafood"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-17.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Small Bites"
+    },
+    {
+      "id": "asian-fritters",
+      "name": "Asian Fritters",
+      "section": "Makanan",
+      "category": "Small Bites",
+      "price": 30000,
+      "currency": "IDR",
+      "description": "Vegetable spring rolls, corn fritters, Asian dipping sauce.",
+      "image": "images/makanan/asian-fritters.webp",
+      "image_type": "product",
+      "source_page": 17,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "vegetarian_option_available"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-17.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Small Bites"
+    },
+    {
+      "id": "cheesy-chicken-balls",
+      "name": "Cheesy Chicken Balls",
+      "section": "Makanan",
+      "category": "Small Bites",
+      "price": 36000,
+      "currency": "IDR",
+      "description": "4 crispy fried chicken balls, cheese sauce.",
+      "image": "images/makanan/cheesy-chicken-balls.webp",
+      "image_type": "product",
+      "source_page": 17,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-17.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Small Bites"
+    },
+    {
+      "id": "hand-cut-potatoes",
+      "name": "Hand-Cut Potatoes",
+      "section": "Makanan",
+      "category": "Small Bites",
+      "price": 29000,
+      "currency": "IDR",
+      "description": "Freshly cut crispy potatoes, ketchup.",
+      "image": "images/makanan/hand-cut-potatoes.webp",
+      "image_type": "product",
+      "source_page": 17,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [
+        "vegetarian_option_available"
+      ],
+      "over_budget_base": false,
+      "source_image": "reference/page-17.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Small Bites"
+    },
+    {
+      "id": "beef-bratwurst-chips",
+      "name": "Beef Bratwurst & Chips",
+      "section": "Makanan",
+      "category": "Small Bites",
+      "price": 39000,
+      "currency": "IDR",
+      "description": "Beef bratwurst, hand-cut potatoes, ketchup.",
+      "image": "images/makanan/beef-bratwurst-chips.webp",
+      "image_type": "product",
+      "source_page": 17,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-17.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Small Bites"
+    },
+    {
+      "id": "crispy-chicken-popcorn-chips",
+      "name": "Crispy Chicken Popcorn & Chips",
+      "section": "Makanan",
+      "category": "Small Bites",
+      "price": 36000,
+      "currency": "IDR",
+      "description": "Crispy chicken popcorn, hand-cut potatoes, ketchup.",
+      "image": "images/makanan/crispy-chicken-popcorn-chips.webp",
+      "image_type": "product",
+      "source_page": 17,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-17.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Small Bites"
+    },
+    {
+      "id": "espresso",
+      "name": "Espresso",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 30000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/espresso.webp",
+      "image_type": "product",
+      "source_page": 6,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-06.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Signature",
+      "temperature": "Panas"
+    },
+    {
+      "id": "long-black",
+      "name": "Long Black",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 32000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/long-black.webp",
+      "image_type": "product",
+      "source_page": 6,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-06.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Signature"
+    },
+    {
+      "id": "cafe-latte",
+      "name": "Cafe Latte",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 38000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/cafe-latte.webp",
+      "image_type": "product",
+      "source_page": 6,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-06.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Signature"
+    },
+    {
+      "id": "cappuccino",
+      "name": "Cappuccino",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 38000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/cappuccino.webp",
+      "image_type": "product",
+      "source_page": 6,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-06.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Signature"
+    },
+    {
+      "id": "mocha",
+      "name": "Mocha",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 48000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/mocha.webp",
+      "image_type": "product",
+      "source_page": 6,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-06.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Signature"
+    },
+    {
+      "id": "caramel-macchiato",
+      "name": "Caramel Macchiato",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 40000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/caramel-macchiato.webp",
+      "image_type": "product",
+      "source_page": 6,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-06.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Signature"
+    },
+    {
+      "id": "honey-oat-latte",
+      "name": "Honey Oat Latte",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 42000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/honey-oat-latte.webp",
+      "image_type": "product",
+      "source_page": 7,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-07.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Signature"
+    },
+    {
+      "id": "coconut-latte",
+      "name": "Coconut Latte",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 38000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/coconut-latte.webp",
+      "image_type": "product",
+      "source_page": 7,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-07.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Signature",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "flavored-latte-vanilla",
+      "name": "Flavored Latte – Vanilla",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 42000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/flavored-latte.webp",
+      "image_type": "shared_reference",
+      "source_page": 7,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-07.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Signature",
+      "source_menu_id": "flavored-latte"
+    },
+    {
+      "id": "flavored-latte-hazelnut",
+      "name": "Flavored Latte – Hazelnut",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 42000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/flavored-latte.webp",
+      "image_type": "shared_reference",
+      "source_page": 7,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-07.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Signature",
+      "source_menu_id": "flavored-latte"
+    },
+    {
+      "id": "flavored-latte-butterscotch",
+      "name": "Flavored Latte – Butterscotch",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 42000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/flavored-latte.webp",
+      "image_type": "shared_reference",
+      "source_page": 7,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-07.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Signature",
+      "source_menu_id": "flavored-latte"
+    },
+    {
+      "id": "flavored-americano-yuzu",
+      "name": "Flavored Americano – Yuzu",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 39000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/flavored-americano.webp",
+      "image_type": "shared_reference",
+      "source_page": 7,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-07.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Signature",
+      "temperature": "Dingin",
+      "source_menu_id": "flavored-americano"
+    },
+    {
+      "id": "flavored-americano-orange",
+      "name": "Flavored Americano – Orange",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 39000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/flavored-americano.webp",
+      "image_type": "shared_reference",
+      "source_page": 7,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-07.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Signature",
+      "temperature": "Dingin",
+      "source_menu_id": "flavored-americano"
+    },
+    {
+      "id": "flavored-americano-jasmine",
+      "name": "Flavored Americano – Jasmine",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 39000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/flavored-americano.webp",
+      "image_type": "shared_reference",
+      "source_page": 7,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-07.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Signature",
+      "temperature": "Dingin",
+      "source_menu_id": "flavored-americano"
+    },
+    {
+      "id": "espresso-matcha-latte",
+      "name": "Espresso Matcha Latte",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 50000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/espresso-matcha-latte.webp",
+      "image_type": "product",
+      "source_page": 7,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-07.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Signature"
+    },
+    {
+      "id": "indonesian-creamy-latte",
+      "name": "Indonesian Creamy Latte",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 38000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/indonesian-creamy-latte.webp",
+      "image_type": "product",
+      "source_page": 8,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-08.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Collection"
+    },
+    {
+      "id": "spanish-latte",
+      "name": "Spanish Latte",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 38000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/spanish-latte.webp",
+      "image_type": "product",
+      "source_page": 8,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-08.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Collection"
+    },
+    {
+      "id": "tiramisu-coffee",
+      "name": "Tiramisu Coffee",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 45000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/tiramisu-coffee.webp",
+      "image_type": "product",
+      "source_page": 8,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-08.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Collection",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "korean-vanilla-latte",
+      "name": "Korean Vanilla Latte",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 45000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/korean-vanilla-latte.webp",
+      "image_type": "product",
+      "source_page": 8,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-08.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Collection",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "tokyo-dirty-latte",
+      "name": "Tokyo Dirty Latte",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 42000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/tokyo-dirty-latte.webp",
+      "image_type": "product",
+      "source_page": 8,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-08.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Collection",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "irish-coffee",
+      "name": "Irish Coffee",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 42000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/irish-coffee.webp",
+      "image_type": "product",
+      "source_page": 8,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-08.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Collection",
+      "temperature": "Hangat"
+    },
+    {
+      "id": "turkish-coffee",
+      "name": "Turkish Coffee",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 35000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/turkish-coffee.webp",
+      "image_type": "product",
+      "source_page": 8,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-08.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Collection"
+    },
+    {
+      "id": "vietnamese-ginger-coffee",
+      "name": "Vietnamese Ginger Coffee",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 35000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/vietnamese-ginger-coffee.webp",
+      "image_type": "product",
+      "source_page": 8,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-08.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Bluewell Collection"
+    },
+    {
+      "id": "cold-brew-black",
+      "name": "Cold Brew Black",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 39000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/cold-brew-black.webp",
+      "image_type": "product",
+      "source_page": 10,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-10.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Cold Brew",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "cold-brew-white-oat",
+      "name": "Cold Brew White Oat",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 45000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/cold-brew-white-oat.webp",
+      "image_type": "product",
+      "source_page": 10,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-10.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Cold Brew",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "cold-brew-peach-soda",
+      "name": "Cold Brew Peach Soda",
+      "section": "Minuman",
+      "category": "Coffee",
+      "price": 42000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/cold-brew-peach-soda.webp",
+      "image_type": "product",
+      "source_page": 10,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-10.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Cold Brew",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "cocoa-latte",
+      "name": "Cocoa Latte",
+      "section": "Minuman",
+      "category": "Non Coffee",
+      "price": 40000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/shared/non-coffee.webp",
+      "image_type": "shared_reference",
+      "source_page": 10,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-10.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Non Coffee"
+    },
+    {
+      "id": "hazelnut-mint-cocoa-latte",
+      "name": "Hazelnut Mint Cocoa Latte",
+      "section": "Minuman",
+      "category": "Non Coffee",
+      "price": 48000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 10,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-10.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Non Coffee"
+    },
+    {
+      "id": "matcha-latte",
+      "name": "Matcha Latte",
+      "section": "Minuman",
+      "category": "Non Coffee",
+      "price": 45000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 10,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-10.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Non Coffee"
+    },
+    {
+      "id": "strawberry-matcha-latte",
+      "name": "Strawberry Matcha Latte",
+      "section": "Minuman",
+      "category": "Non Coffee",
+      "price": 52000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 10,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-10.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Non Coffee"
+    },
+    {
+      "id": "yuzu-matcha-latte",
+      "name": "Yuzu Matcha Latte",
+      "section": "Minuman",
+      "category": "Non Coffee",
+      "price": 52000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 10,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-10.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Non Coffee"
+    },
+    {
+      "id": "original-lemonade",
+      "name": "Original Lemonade",
+      "section": "Minuman",
+      "category": "Refreshing",
+      "price": 30000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/original-lemonade.webp",
+      "image_type": "product",
+      "source_page": 10,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-10.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Refreshing",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "original-lemonade-soda",
+      "name": "Original Lemonade Soda",
+      "section": "Minuman",
+      "category": "Refreshing",
+      "price": 32000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/original-lemonade-soda.webp",
+      "image_type": "product",
+      "source_page": 10,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-10.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Refreshing",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "tamarind-virgin-mojito",
+      "name": "Tamarind Virgin Mojito",
+      "section": "Minuman",
+      "category": "Refreshing",
+      "price": 36000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/tamarind-virgin-mojito.webp",
+      "image_type": "product",
+      "source_page": 10,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-10.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Refreshing",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "matcha-lemonade",
+      "name": "Matcha Lemonade",
+      "section": "Minuman",
+      "category": "Refreshing",
+      "price": 37000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/matcha-lemonade.webp",
+      "image_type": "product",
+      "source_page": 10,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-10.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Refreshing",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "strawberry-citrus-lemonade",
+      "name": "Strawberry Citrus Lemonade",
+      "section": "Minuman",
+      "category": "Refreshing",
+      "price": 39000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/strawberry-citrus-lemonade.webp",
+      "image_type": "product",
+      "source_page": 10,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-10.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Refreshing",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "strawberry-peach-iced-jasmine-tea",
+      "name": "Strawberry Peach Iced Jasmine Tea",
+      "section": "Minuman",
+      "category": "Tea",
+      "price": 36000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/strawberry-peach-iced-jasmine-tea.webp",
+      "image_type": "product",
+      "source_page": 11,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Tea – Signature",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "cinnamon-spiced-iced-black-tea",
+      "name": "Cinnamon Spiced Iced Black Tea",
+      "section": "Minuman",
+      "category": "Tea",
+      "price": 34000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/cinnamon-spiced-iced-black-tea.webp",
+      "image_type": "product",
+      "source_page": 11,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Tea – Signature",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "pandan-lemongrass-iced-green-tea",
+      "name": "Pandan Lemongrass Iced Green Tea",
+      "section": "Minuman",
+      "category": "Tea",
+      "price": 32000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/pandan-lemongrass-iced-green-tea.webp",
+      "image_type": "product",
+      "source_page": 11,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Tea – Signature",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "rose-lychee-oolong",
+      "name": "Rose Lychee Oolong",
+      "section": "Minuman",
+      "category": "Tea",
+      "price": 32000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 11,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Tea – Signature",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "peach-mint-green-tea",
+      "name": "Peach Mint Green Tea",
+      "section": "Minuman",
+      "category": "Tea",
+      "price": 32000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 11,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Tea – Signature",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "osmanthus-lime-green-tea",
+      "name": "Osmanthus Lime Green Tea",
+      "section": "Minuman",
+      "category": "Tea",
+      "price": 32000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 11,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Tea – Signature",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "black-lemon-tea",
+      "name": "Black Lemon Tea",
+      "section": "Minuman",
+      "category": "Tea",
+      "price": 30000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 11,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Tea – Signature",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "peach-oolong-milk-tea",
+      "name": "Peach Oolong Milk Tea",
+      "section": "Minuman",
+      "category": "Tea",
+      "price": 35000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 11,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Tea – Milk Tea",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "osmanthus-earl-grey-latte",
+      "name": "Osmanthus Earl Grey Latte",
+      "section": "Minuman",
+      "category": "Tea",
+      "price": 35000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 11,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Tea – Milk Tea",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "hongkong-milk-tea",
+      "name": "Hongkong Milk Tea",
+      "section": "Minuman",
+      "category": "Tea",
+      "price": 35000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 11,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Tea – Milk Tea"
+    },
+    {
+      "id": "english-breakfast-tea",
+      "name": "English Breakfast Tea",
+      "section": "Minuman",
+      "category": "Tea",
+      "price": 25000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 11,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Tea – Tea Bag"
+    },
+    {
+      "id": "jasmine-tea",
+      "name": "Jasmine Tea",
+      "section": "Minuman",
+      "category": "Tea",
+      "price": 25000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 11,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Tea – Tea Bag"
+    },
+    {
+      "id": "oolong-tea",
+      "name": "Oolong Tea",
+      "section": "Minuman",
+      "category": "Tea",
+      "price": 25000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 11,
+      "options": [
+        {
+          "id": "serving",
+          "name": "Panas atau dingin",
+          "min_select": 1,
+          "max_select": 1,
+          "choices": [
+            {
+              "id": "panas",
+              "name": "Panas",
+              "price_delta": 0
+            },
+            {
+              "id": "dingin",
+              "name": "Dingin",
+              "price_delta": 0
+            }
+          ]
+        }
+      ],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Tea – Tea Bag"
+    },
+    {
+      "id": "pink-mermaid",
+      "name": "Pink Mermaid",
+      "section": "Minuman",
+      "category": "Smoothie",
+      "price": 45000,
+      "currency": "IDR",
+      "description": "Strawberry, banana, fresh milk & oat cracker.",
+      "image": null,
+      "image_type": "none",
+      "source_page": 11,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Smoothies"
+    },
+    {
+      "id": "banana-beach-original",
+      "name": "Banana Beach – Original",
+      "section": "Minuman",
+      "category": "Smoothie",
+      "price": 45000,
+      "currency": "IDR",
+      "description": "Banana, honey oat milk & oat cracker.",
+      "image": null,
+      "image_type": "none",
+      "source_page": 11,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Smoothies",
+      "source_menu_id": "banana-beach"
+    },
+    {
+      "id": "banana-beach-chocolate",
+      "name": "Banana Beach – Chocolate",
+      "section": "Minuman",
+      "category": "Smoothie",
+      "price": 45000,
+      "currency": "IDR",
+      "description": "Banana, honey oat milk & oat cracker.",
+      "image": null,
+      "image_type": "none",
+      "source_page": 11,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Smoothies",
+      "source_menu_id": "banana-beach"
+    },
+    {
+      "id": "still-water",
+      "name": "Still Water",
+      "section": "Minuman",
+      "category": "Water",
+      "price": 15000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 11,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Water"
+    },
+    {
+      "id": "sparkling-water",
+      "name": "Sparkling Water",
+      "section": "Minuman",
+      "category": "Water",
+      "price": 30000,
+      "currency": "IDR",
+      "description": "",
+      "image": null,
+      "image_type": "none",
+      "source_page": 11,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-11.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Water"
+    },
+    {
+      "id": "original-white-chocolate",
+      "name": "Original White Chocolate",
+      "section": "Minuman",
+      "category": "Kids Drink",
+      "price": 36000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/original-white-chocolate.webp",
+      "image_type": "product",
+      "source_page": 12,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-12.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Kids Drinks",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "oreo-vanilla-milk",
+      "name": "Oreo Vanilla Milk",
+      "section": "Minuman",
+      "category": "Kids Drink",
+      "price": 35000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/oreo-vanilla-milk.webp",
+      "image_type": "product",
+      "source_page": 12,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-12.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Kids Drinks",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "choco-hazelnut-cream-cheese",
+      "name": "Choco Hazelnut Cream Cheese",
+      "section": "Minuman",
+      "category": "Kids Drink",
+      "price": 35000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/choco-hazelnut-cream-cheese.webp",
+      "image_type": "product",
+      "source_page": 12,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-12.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Kids Drinks",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "yalkult-lemonade",
+      "name": "Yalkult Lemonade",
+      "section": "Minuman",
+      "category": "Kids Drink",
+      "price": 33000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/yalkult-lemonade.webp",
+      "image_type": "product",
+      "source_page": 12,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-12.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Kids Drinks",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "strawberry-white-chocolate",
+      "name": "Strawberry White Chocolate",
+      "section": "Minuman",
+      "category": "Kids Drink",
+      "price": 36000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/minuman/strawberry-white-chocolate.webp",
+      "image_type": "product",
+      "source_page": 12,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-12.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Kids Drinks",
+      "temperature": "Dingin"
+    },
+    {
+      "id": "coffee-jelly-ice-cream",
+      "name": "Coffee Jelly Ice Cream",
+      "section": "Dessert",
+      "category": "Signature",
+      "price": 45000,
+      "currency": "IDR",
+      "description": "Samudra coffee jelly, ice cream, coffee syrup, evaporated milk.",
+      "image": "images/dessert/coffee-jelly-ice-cream.webp",
+      "image_type": "product",
+      "source_page": 5,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-05.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Signature"
+    },
+    {
+      "id": "affogato",
+      "name": "Affogato",
+      "section": "Dessert",
+      "category": "Ice Cream",
+      "price": 38000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/dessert/affogato.webp",
+      "image_type": "product",
+      "source_page": 12,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-12.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Ice Cream"
+    },
+    {
+      "id": "hazelnut-peanut-choco-ice-cream",
+      "name": "Hazelnut Peanut Choco Ice Cream",
+      "section": "Dessert",
+      "category": "Ice Cream",
+      "price": 35000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/dessert/hazelnut-peanut-choco-ice-cream.webp",
+      "image_type": "product",
+      "source_page": 12,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-12.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Ice Cream"
+    },
+    {
+      "id": "strawberry-cheesecake-ice-cream",
+      "name": "Strawberry Cheesecake Ice Cream",
+      "section": "Dessert",
+      "category": "Ice Cream",
+      "price": 36000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/dessert/strawberry-cheesecake-ice-cream.webp",
+      "image_type": "product",
+      "source_page": 12,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-12.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Ice Cream"
+    },
+    {
+      "id": "caramel-crunch-cheesecake-ice-cream",
+      "name": "Caramel Crunch Cheesecake Ice Cream",
+      "section": "Dessert",
+      "category": "Ice Cream",
+      "price": 36000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/dessert/caramel-crunch-cheesecake-ice-cream.webp",
+      "image_type": "product",
+      "source_page": 12,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-12.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Ice Cream"
+    },
+    {
+      "id": "matcha-peach-mint-ice-cream",
+      "name": "Matcha Peach Mint Ice Cream",
+      "section": "Dessert",
+      "category": "Ice Cream",
+      "price": 37000,
+      "currency": "IDR",
+      "description": "",
+      "image": "images/dessert/matcha-peach-mint-ice-cream.webp",
+      "image_type": "product",
+      "source_page": 12,
+      "options": [],
+      "availability": "not_specified",
+      "notes": [],
+      "menu_tags": [],
+      "over_budget_base": false,
+      "source_image": "reference/page-12.webp",
+      "has_review_flags": false,
+      "price_type": "fixed",
+      "source_category": "Ice Cream"
+    }
+  ]
+}

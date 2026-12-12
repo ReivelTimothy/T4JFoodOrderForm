@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "outputDirectory": "public",
+  "buildCommand": "",
+  "rewrites": [
+    {
+      "source": "/admin",
+      "destination": "/admin.html"
+    },
+    {
+      "source": "/admin/rekap",
+      "destination": "/reports.html"
+    },
+    {
+      "source": "/settings",
+      "destination": "/settings.html"
+    }
+  ],
+  "functions": {
+    "api/event.js": {
+      "maxDuration": 30,
+      "includeFiles": "data/menu.json"
+    }
+  }
+}
