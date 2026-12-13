@@ -6,7 +6,16 @@ var Bluewell = (function () {
   function fail(message, code='INVALID') { const e=new Error(message); e.code=code; throw e; }
   const object = x => x && typeof x==='object' && !Array.isArray(x);
   const money = n => 'Rp'+Number(n).toLocaleString('id-ID');
-  const initialSettings = () => ({open:true, disabledMenuIds:['irish-coffee']});
+  const initialSettings = () => ({open:true, disabledMenuIds:['irish-coffee'], defaultBudget:BUDGET});
+  function validBudget(n){if(!Number.isSafeInteger(n)||n<1||n>10000000)fail('Alokasi harus berupa bilangan bulat Rp1–Rp10.000.000.');return n;}
+  function budgetPlan(payload,roster,orders,current){
+    const limit=validBudget(payload.limit),scope=payload.scope;
+    if(!['default','pending','all'].includes(scope))fail('Cakupan alokasi tidak valid.');
+    const targets=roster.filter(p=>scope==='all'||(scope==='default'?p.limit===current:!own(orders,p.id)));
+    const blocked=targets.filter(p=>own(orders,p.id)&&orders[p.id].total>limit).map(p=>({name:p.name,total:orders[p.id].total}));
+    const signature=JSON.stringify([current,limit,scope,targets.map(p=>[p.id,p.limit,own(orders,p.id)?orders[p.id].total:null])]);
+    return {limit,scope,current,count:targets.length,changed:targets.filter(p=>p.limit!==limit).length,blocked,signature,ids:targets.map(p=>p.id)};
+  }
   function available(m,s,limit=BUDGET) { return m.price<=limit && !s.disabledMenuIds.includes(m.id) && m.category!=='Breakfast'; }
   function allowedGroup(g,s) { return g.min_select>0 && g.choices.every(c=>c.price_delta===0); }
   function minPrice(m,s) { return m.price+m.options.reduce((a,g)=>a+(allowedGroup(g,s)?g.choices.map(c=>c.price_delta).sort((x,y)=>x-y).slice(0,g.min_select).reduce((x,y)=>x+y,0):0),0); }
@@ -62,35 +71,44 @@ var Bluewell = (function () {
       const x=map.get(key); x.qty+=l.qty; x.subtotal+=l.subtotal;
     } return [...map.values()].sort((a,b)=>a.section.localeCompare(b.section)||a.name.localeCompare(b.name));
   }
-  function validateRoster(roster){
+  function validateRoster(roster,defaultBudget=BUDGET){
     if(!Array.isArray(roster)||roster.length>30) fail('Daftar peserta maksimal 30 orang.');
     const ids=new Set(),names=new Set();
-    return roster.map(p=>{if(!object(p)||typeof p.id!=='string'||!/^[a-zA-Z0-9_-]{1,32}$/.test(p.id)||typeof p.name!=='string'||!p.name.trim()||p.name.trim().length>80||ids.has(p.id)||names.has(p.name.trim().toLowerCase())) fail('ID dan nama peserta harus unik dan valid.');ids.add(p.id);names.add(p.name.trim().toLowerCase());const limit=p.limit===undefined?BUDGET:p.limit;if(!Number.isSafeInteger(limit)||limit<1||limit>10000000)fail('Alokasi peserta tidak valid.');return {id:p.id,name:p.name.trim(),limit};});
+    return roster.map(p=>{if(!object(p)||typeof p.id!=='string'||!/^[a-zA-Z0-9_-]{1,32}$/.test(p.id)||typeof p.name!=='string'||!p.name.trim()||p.name.trim().length>80||ids.has(p.id)||names.has(p.name.trim().toLowerCase())) fail('ID dan nama peserta harus unik dan valid.');ids.add(p.id);names.add(p.name.trim().toLowerCase());const limit=p.limit===undefined?defaultBudget:p.limit;if(!Number.isSafeInteger(limit)||limit<1||limit>10000000)fail('Alokasi peserta tidak valid.');return {id:p.id,name:p.name.trim(),limit};});
   }
   function dispatch(action,payload,state,items,roster,now){
     if(!object(payload)) fail('Payload tidak valid.');
-    const s=state.settings; const orders=state.orders;
-    roster=state.participants===undefined?validateRoster(roster):validateRoster(state.participants);
+    const s={...initialSettings(),...state.settings}; validBudget(s.defaultBudget); const orders=state.orders;
+    roster=state.participants===undefined?validateRoster(roster,s.defaultBudget):validateRoster(state.participants,s.defaultBudget);
     const participant=id=>{const p=roster.find(x=>x.id===id);if(!p)fail('Peserta tidak dikenal.');return p;};
     if(action==='public') return {settings:s,participants:roster.map(p=>({id:p.id,name:p.name,ordered:own(orders,p.id)}))};
-    if(action==='admin.list') return {settings:s,participants:roster,orders:Object.values(orders),budget:BUDGET,catalog:items};
+    if(action==='admin.list') return {settings:s,participants:roster,orders:Object.values(orders),budget:s.defaultBudget,catalog:items};
     if(action==='choices'||action==='admin.choices'){
       const p=participant(payload.participantId);
       if(action==='choices'&&(!s.open||own(orders,p.id)))fail('Pemilihan tidak tersedia. Hubungi panitia.');
-      return {items:catalogChoices(payload.section,payload.prior||[],items,s,p.limit)};
+      return {items:catalogChoices(payload.section,payload.prior||[],items,s,p.limit),defaultBudget:s.defaultBudget,participantBudget:p.limit};
+    }
+    if(action==='admin.budget.preview'||action==='admin.budget.apply'){
+      const plan=budgetPlan(payload,roster,orders,s.defaultBudget);
+      if(action==='admin.budget.preview')return plan;
+      if(payload.signature!==plan.signature)fail('Data berubah sejak pratinjau. Silakan cek ulang.');
+      if(plan.blocked.length)fail('Alokasi baru lebih rendah dari pesanan: '+plan.blocked.map(x=>x.name).join(', ')+'. Tidak ada perubahan.','BUDGET');
+      state.participants=validateRoster(roster.map(p=>plan.ids.includes(p.id)?{...p,limit:plan.limit}:p),plan.limit);
+      state.settings={...s,defaultBudget:plan.limit};
+      return {settings:state.settings,participants:state.participants,count:plan.count,changed:plan.changed};
     }
     if(action==='admin.participants.limit'){
-      const p=participant(payload.participantId);if(own(orders,p.id)&&orders[p.id].total>payload.limit)fail('Alokasi baru kurang dari pilihan yang tersimpan.');
+      const p=participant(payload.participantId);validBudget(payload.limit);if(own(orders,p.id)&&orders[p.id].total>payload.limit)fail('Alokasi baru kurang dari pilihan yang tersimpan.');
       state.participants=validateRoster(roster.map(x=>x.id===p.id?{...x,limit:payload.limit}:x));return {participants:state.participants};
     }
     if(action==='admin.settings'){
       if(typeof payload.open!=='boolean') fail('Pengaturan tidak valid.');
       if(!Array.isArray(payload.disabledMenuIds)||payload.disabledMenuIds.some(id=>!items.some(m=>m.id===id)))fail('Menu tidak valid.');
-      state.settings={open:payload.open,disabledMenuIds:[...new Set(payload.disabledMenuIds)]};return {settings:state.settings};
+      state.settings={...s,open:payload.open,disabledMenuIds:[...new Set(payload.disabledMenuIds)]};return {settings:state.settings};
     }
     if(action==='admin.participants.add'){
       if(!Array.isArray(payload.participants)||!payload.participants.length)fail('Masukkan minimal satu nama.');
-      state.participants=validateRoster([...roster,...payload.participants]);return {participants:state.participants};
+      state.participants=validateRoster([...roster,...payload.participants],s.defaultBudget);return {participants:state.participants};
     }
     if(action==='admin.participants.rename'){
       const p=participant(payload.participantId);state.participants=validateRoster(roster.map(x=>x.id===p.id?{...p,name:payload.name}:x));
@@ -122,4 +140,4 @@ var Bluewell = (function () {
   }
   return {BUDGET,money,initialSettings,available,allowedGroup,minPrice,normalizeLine,normalizeCart,indicator,catalogChoices,aggregate,validateRoster,dispatch};
 })();
-
+if(typeof module!=='undefined'&&module.exports)module.exports=Bluewell;
